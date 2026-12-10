@@ -1,4 +1,4 @@
-# Editor settings
+# vimwok-editor-settings
 
 Filetype-specific options, line widths and indentation controls.
 
